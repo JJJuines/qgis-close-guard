@@ -1,0 +1,16 @@
+[general]
+name=关闭守护
+description=点击关闭按钮时接管退出：可选先保存项目，随后强制结束 QGIS 及全部子进程，绕过退出卡死。
+version=1.0.0
+qgisMinimumVersion=3.22
+author=Juines
+email=
+about=解决 QGIS 点击关闭后卡死（退出序列死锁）问题。关闭事件到达主窗口时即被本插件拦截：可选提示保存项目，随后 os._exit 立即终止主进程，并由独立外部进程 taskkill /F /T 清理整个进程树，完全绕开 QGIS 自身的 QSettings 保存与插件卸载流程。菜单「插件 → 关闭守护」提供「立即强制退出」与「设置」。
+category=Plugins
+experimental=False
+
+
+# AI生成
+
+
+AI生成
